@@ -11,7 +11,13 @@ _**Atenção!**_: Antes de mais nada, faça o download na aba de <a href="https:
 
 _**Obs:**_ Caso ocorra algum erro durante sua execução, por favor reinicie o programa como _administrador_
 
-5. Ao iniciar o programa estará habilitado automaticamente(ícone verde),
+***
+
+
+# Painel de configurações
+### Como acessar
+
+1. Ao iniciar o programa estará habilitado automaticamente(ícone verde),
 
 <img src="https://github.com/Gustavo-Kuze/CadeMeuMouse/blob/master/git_resources/imgs/6.PNG" width="430"/>
 
@@ -19,10 +25,14 @@ _**Obs:**_ Caso ocorra algum erro durante sua execução, por favor reinicie o p
 
 <img src="https://github.com/Gustavo-Kuze/CadeMeuMouse/blob/master/git_resources/imgs/7.PNG" width="430"/>
 
-6. Agora você tem acesso ao menu de contexto e pode acessar as configurações do programa
+2. Agora você tem acesso ao menu de contexto e pode acessar as configurações do programa
 
 <img src="https://github.com/Gustavo-Kuze/CadeMeuMouse/blob/master/git_resources/imgs/8.png" width="900"/>
 
-7 A janela de configurações é semelhante à mostrada na figura abaixo, podendo mostrar seu idioma em Inglês para o caso de você não estar utilizando um sistema localizado como pt-BR
+
+3. A janela de configurações é semelhante à mostrada na figura abaixo, podendo mostrar seu idioma em Inglês para o caso de você não estar utilizando um sistema localizado como pt-BR
 
 <img src="https://github.com/Gustavo-Kuze/CadeMeuMouse/blob/master/git_resources/imgs/9.PNG" width="900"/>
+
+### Como funcionam as configurações do CadeMeuMouse
+
