@@ -41,8 +41,8 @@ _**Obs:**_ Caso ocorra algum erro durante sua execução, por favor reinicie o p
 - **Modo de sensibilidade**: A diferença entre os modos de sensibilidade é o número de vezes que você precisa sacudir o mouse para que ele seja ampliado. Esse número varia de acordo com a velocidade que você faz os movimentos circulares.
 - **Intervalo entre varreduras**: A detecção de movimentos do CadeMeuMouse, aguarda um número predefinido de milésimos de segundo (100 por padrão), para que ele possa comparar entre os pontos do mouse. Essa configuração é a predefinição deste aguardo.
 - **Tempo de permanência do cursor após a animação**: Quanto tempo o mouse continua na tela após ampliado.
-- **Tamanho inicial da animação** e **Tamanho final da animação**: É o tamanho da imagem antes e depois de ser ampliada. O tamanho máximo é 600, em decorrência à forma como o CadeMeuMouse trabalha com a janela.
+- **Tamanho inicial da animação** e **Tamanho final da animação**: É o tamanho da imagem antes e depois de ser ampliada. O tamanho máximo é 600, em decorrência da forma como o CadeMeuMouse trabalha com a janela.
 - **Iniciar CadeMeuMouse junto do Windows**: Quando habilitado (selecionado), inicia o programa no arranque do sistema.
 - **Imagem do cursor**: Nessa configuração você pode escolher uma imagem customizada para ser mostrada quando o cursor é ampliado na tela! 
-_**Obs**_: Note que quando maior a variedade de cores da imagem, mais ela irá demorar para que a animação seja finalizada. Então opte sempre por imagens PNG com poucas cores, para uma melhor experiência.
+_**Obs**_: Note que quando maior a variedade ou densidade de cores da imagem, mais ela irá demorar para que a animação seja finalizada. Então opte sempre por imagens PNG com poucas cores, para uma melhor experiência.
     
