@@ -3,4 +3,18 @@ _**Atenção!**_: Antes de mais nada, faça o download na aba de <a href="https:
 
 1. Após fazer o download e extrair o arquivo, dê dois cliques para abrir o instalador;
 2. Na tela que se abre, você terá a opção de escolher onde o programa será instalado, como mostra a figura abaixo:
-<img src="https://github.com/Gustavo-Kuze/CadeMeuMouse/blob/master/git_resources/imgs/3.PNG" width="400"/>
+
+<img src="https://github.com/Gustavo-Kuze/CadeMeuMouse/blob/master/git_resources/imgs/3.PNG" width="900"/>;
+
+3. Clique em instalar e aguarde que o progresso seja finalizado, para em seguida clicar em finalizar;
+4. Clique duas vezes no ícone do [CadeMeuMouse](https://github.com/Gustavo-Kuze/CadeMeuMouse) para abrir o programa.
+
+_**Obs:**_ Caso ocorra algum erro durante sua execução, por favor reinicie o programa como _administrador_;
+
+5. Ao iniciar o programa estará habilitado automaticamente(ícone verde),
+
+<img src="https://github.com/Gustavo-Kuze/CadeMeuMouse/blob/master/git_resources/imgs/6.PNG" width="430"/>;
+
+ caso queira desabilitá-lo para ter acesso ao menu de contexto, clique duas vezes sobre o ícone na bandeja do sistema. O ícone ficará vermelho, como indica a figura;
+
+<img src="https://github.com/Gustavo-Kuze/CadeMeuMouse/blob/master/git_resources/imgs/7.PNG" width="430"/>;
