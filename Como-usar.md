@@ -39,6 +39,7 @@ _**Obs:**_ Caso ocorra algum erro durante sua execução, por favor reinicie o p
     A primeira vez que você iniciar o CadeMeuMouse, ele irá criar um arquivo JSON na pasta `[instalação]\resources\settings\cademeumouse.json` com os parâmetros padrão de funcionamento, e logo em seguida carregar estes dados na memória para um acesso rápido durante sua execução. Este carregamento acontece _sempre_, mesmo quando as configurações já tiverem sido alteradas por você.
 
 - **Modo de sensibilidade**: A diferença entre os modos de sensibilidade é o número de vezes que você precisa sacudir o mouse para que ele seja ampliado. Esse número varia de acordo com a velocidade que você faz os movimentos circulares.
-- **Intervalo entre varreduras**
+- **Intervalo entre varreduras**: A detecção de movimentos do CadeMeuMouse, aguarda um número predefinido de milésimos de segundo (100 por padrão), para que ele possa comparar entre os pontos do mouse. Essa configuração é a predefinição deste aguardo.
+
 
     
