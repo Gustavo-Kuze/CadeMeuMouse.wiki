@@ -1,3 +1,7 @@
+# Como funciona
+É muito simples utilizar o CadeMeuMouse. Tudo que você precisa fazer, são movimentos circulares. Note que a velocidade necessária para fazê-lo funcionar, é relativa ao "intervalo entre varreduras" (100 por padrão) e "modo de sensibilidade" (normal por padrão) que você definiu nas configurações, então continue tentando em diferentes velocidades e tamanhos de circulo que o cursor irá aparecer eventualmente!
+Caso você esteja pressionando algum botão principal do mouse (esquerdo, do meio ou direito), o cursor não irá ser redimensionado.
+
 # Instalação
 _**Atenção!**_: Antes de mais nada, faça o download na aba de <a href="https://github.com/Gustavo-Kuze/CadeMeuMouse/releases">Releases</a>.
 
