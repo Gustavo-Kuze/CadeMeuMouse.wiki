@@ -14,7 +14,7 @@ _**Obs**_: If any errors ocurr, please restart the program as _administrator_
 ***
 
 
-# Settings panel
+# Settings window
 ### How to access
 
 1. When You open the program, It'll be automatically enabled (green icon),
