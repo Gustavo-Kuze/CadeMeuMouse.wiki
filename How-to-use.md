@@ -1,12 +1,12 @@
 # Installation
 _**Warning**_: First of all, download the program from the <a href="https://github.com/Gustavo-Kuze/CadeMeuMouse/releases">releases</a> tab.
 
-1. After downloading and extracting the zip files, double click It to open the installer
+1. After downloading and extracting the zip file, double click It to open the installer
 2. In the next screen, You'll have the option to choose the installation directory, as You can see below:
 
 <img src="https://github.com/Gustavo-Kuze/CadeMeuMouse/blob/master/git_resources/imgs/3.PNG" width="900"/>;
 
-3. Click in "install", and wait until the process is done
+3. Click in "install", and wait until the process is finished
 4. Double click [CadeMeuMouse](https://github.com/Gustavo-Kuze/CadeMeuMouse) and open It up.
 
 _**Obs**_: If any errors ocurr, please restart the program as _administrator_
