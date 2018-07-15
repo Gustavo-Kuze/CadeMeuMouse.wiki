@@ -9,7 +9,7 @@ _**Warning!**_: First of all, download the program from the <a href="https://git
 3. Click in "install", and wait until the process is done
 4. Double click [CadeMeuMouse](https://github.com/Gustavo-Kuze/CadeMeuMouse) and open It up.
 
-_**Obs:**_If any errors ocurr, please restart the program as _administrator_
+_**Obs**_: If any errors ocurr, please restart the program as _administrator_
 
 ***
 
@@ -34,11 +34,11 @@ if You wish to disabled It, so You can have access to the context menu, double c
 
 <img src="https://github.com/Gustavo-Kuze/CadeMeuMouse/blob/master/git_resources/imgs/9.PNG" width="900"/>
 
-How CadeMeuMouse's settings work
+## How CadeMeuMouse's settings work
 The first time you open CadeMeuMouse, It will create a Json file at `[instalação]\resources\settings\cademeumouse.json` directory, with the default configuration set, and load this data to the memory, for a quicker access at the runtime. This loading process will _always_ happen, even after You have changed the settings.
 
-- **Sensitivity mode**: A diferença entre os modos de sensibilidade é o número de vezes que você precisa sacudir o mouse para que ele seja ampliado. Esse número varia de acordo com a velocidade que você faz os movimentos circulares.
-- **Intervalo entre varreduras**: A detecção de movimentos do CadeMeuMouse, aguarda um número predefinido de milésimos de segundo (100 por padrão), para que ele possa comparar entre os pontos do mouse. Essa configuração é a predefinição deste aguardo.
+- **Sensitivity mode**: The difference between the sensitivity modes, is the number of times You have to shake the mouse until It gets amplified. This number varies according to the speed you are doing the circular moviments.
+- **Interval between scans**: CadeMeuMouse's motion detection, waits a predefinied milliseconds (100 by default), so It can compare the mouse points variation. This settings is the definition of that time.
 - **Tempo de permanência do cursor após a animação**: Quanto tempo o mouse continua na tela após ampliado.
 - **Tamanho inicial da animação** e **Tamanho final da animação**: É o tamanho da imagem antes e depois de ser ampliada. O tamanho máximo é 600, em decorrência da forma como o CadeMeuMouse trabalha com a janela.
 - **Iniciar CadeMeuMouse junto do Windows**: Quando habilitado (selecionado), inicia o programa no arranque do sistema.
