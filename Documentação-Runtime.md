@@ -1,4 +1,4 @@
-# Runtime
+# Settings.Runtime
 Esta classe foi criada com o intuito de manter quaisquer atributos de acesso rápido, que seja necessário durante o tempo de execução do programa.
 
 ## Propriedade Loaded
