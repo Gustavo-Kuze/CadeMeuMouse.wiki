@@ -14,7 +14,7 @@ _**Obs:**_ Caso ocorra algum erro durante sua execução, por favor reinicie o p
 ***
 
 
-# Painel de configurações
+# Janela de configurações
 ### Como acessar
 
 1. Ao iniciar o programa estará habilitado automaticamente(ícone verde),
