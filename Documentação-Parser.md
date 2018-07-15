@@ -1,4 +1,4 @@
-# Parser
+# Settings.Parser
 Esta classe é a responsável por fazer a tradução dos dados salvos e do objeto <a href="https://github.com/Gustavo-Kuze/CadeMeuMouse/wiki/Documenta%C3%A7%C3%A3o-SettingsModel">SettingsModel</a>; seja para salvá-los ou carregá-los, para memória, ou para a classe FrmSettings.
 
 ## Método createSettingsIfNeeded
