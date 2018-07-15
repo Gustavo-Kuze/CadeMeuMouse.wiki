@@ -25,12 +25,12 @@ if You wish to disabled It, so You can have access to the context menu, double c
 
 <img src="https://github.com/Gustavo-Kuze/CadeMeuMouse/blob/master/git_resources/imgs/7.PNG" width="430"/>
 
-2. Now You have access to the program's context menu and can bring up the settings panel
+2. Now You have access to the program's context menu and can bring up the settings window
 
 <img src="https://github.com/Gustavo-Kuze/CadeMeuMouse/blob/master/git_resources/imgs/8.png" width="900"/>
 
 
-3. Your settings windows will be similar to the one shown below, and will be translated to Portuguese in case your system is set up to work with "pt-BR" localization
+3. Your settings window will look similar to the one shown below, and will be translated to Portuguese in case your system is set up to work with "pt-BR" localization
 
 <img src="https://github.com/Gustavo-Kuze/CadeMeuMouse/blob/master/git_resources/imgs/9.PNG" width="900"/>
 
