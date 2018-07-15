@@ -17,20 +17,20 @@ _**Obs:**_If any errors ocurr, please restart the program as _administrator_
 # Settings panel
 ### How to access
 
-1. Ao iniciar o programa estará habilitado automaticamente(ícone verde),
+1. When You open the program, It'll be automatically enabled (green icon),
 
 <img src="https://github.com/Gustavo-Kuze/CadeMeuMouse/blob/master/git_resources/imgs/6.PNG" width="430"/>
 
- caso queira desabilitá-lo para ter acesso ao menu de contexto, clique duas vezes sobre o ícone na bandeja do sistema. O ícone ficará vermelho, como indica a figura
+if You wish to disabled It, so You can have access to the context menu, double click the icon on the system tray. The icon will turn red, as you can see in the image 
 
 <img src="https://github.com/Gustavo-Kuze/CadeMeuMouse/blob/master/git_resources/imgs/7.PNG" width="430"/>
 
-2. Agora você tem acesso ao menu de contexto e pode acessar as configurações do programa
+2. Now You have access to the program's context menu and can bring up the settings panel
 
 <img src="https://github.com/Gustavo-Kuze/CadeMeuMouse/blob/master/git_resources/imgs/8.png" width="900"/>
 
 
-3. A janela de configurações é semelhante à mostrada na figura abaixo, podendo mostrar seu idioma em Inglês para o caso de você não estar utilizando um sistema localizado como pt-BR
+3. Your settings windows will be similar to the one shown below, and will be translated to Portuguese in case your system is set up to work with "pt-BR" localization
 
 <img src="https://github.com/Gustavo-Kuze/CadeMeuMouse/blob/master/git_resources/imgs/9.PNG" width="900"/>
 
