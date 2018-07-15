@@ -39,9 +39,8 @@ The first time you open CadeMeuMouse, It will create a Json file at `[instalaç�
 
 - **Sensitivity mode**: The difference between the sensitivity modes, is the number of times You have to shake the mouse until It gets amplified. This number varies according to the speed you are doing the circular moviments.
 - **Interval between scans**: CadeMeuMouse's motion detection, waits a predefinied milliseconds (100 by default), so It can compare the mouse points variation. This settings is the definition of that time.
-- **Tempo de permanência do cursor após a animação**: Quanto tempo o mouse continua na tela após ampliado.
-- **Tamanho inicial da animação** e **Tamanho final da animação**: É o tamanho da imagem antes e depois de ser ampliada. O tamanho máximo é 600, em decorrência da forma como o CadeMeuMouse trabalha com a janela.
-- **Iniciar CadeMeuMouse junto do Windows**: Quando habilitado (selecionado), inicia o programa no arranque do sistema.
-- **Imagem do cursor**: Nessa configuração você pode escolher uma imagem customizada para ser mostrada quando o cursor é ampliado na tela! 
-_**Obs**_: Note que quando maior a variedade ou densidade de cores da imagem, mais ela irá demorar para que a animação seja finalizada. Então opte sempre por imagens PNG com poucas cores, para uma melhor experiência.
+- **Initial animation size** e **final animation size**: It's the pointer image size before and after the animation. The maximum size is 600, due to the way CadeMeuMouse works with the window.
+- **Start CadeMeuMouse at Windows startup**: When enabled(checked), the program gets open at boot time.
+- **Cursor image**: Here You can choose a custom image to appear when the mouse is shaken! 
+_**Obs**_: Note that, the bigger color density of the image, the longer It will take to the animation be completed. So It's advised that You choose a simple PNG with low coloring variation, so You can have a better experience.
     
