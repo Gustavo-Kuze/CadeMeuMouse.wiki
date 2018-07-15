@@ -1,3 +1,7 @@
+# How It works
+It's really simple to use CadeMeuMouse. All You have to do is to make circular movements. Note that the speed needed to get It working, is relative to the "interval between scans" (100 by default) and "sensitivity mode" (normal by default) you choose in the settings, so keep trying in different speeds and circle sizes. The cursor _will_ get zoomed in eventually!
+If You're clicking any of the main mouse buttons (Left, middle or right), the cursor won't get resized.
+
 # Installation
 _**Warning**_: First of all, download the program from the <a href="https://github.com/Gustavo-Kuze/CadeMeuMouse/releases">releases</a> tab.
 
